@@ -25,7 +25,13 @@ Ex :
 ```
 - month doit être compris dans ` ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]`
 - year doit être compris entre l'année en cours (2019) et 1990
- 
+
+#### Pagination :
+
+```
+/data/types/event?page=${page}&per=${per}
+```
+
 #### Url d'un item :
 ```/data/items/:id```
 
