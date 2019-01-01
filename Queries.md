@@ -1,5 +1,5 @@
 ### Les url de type de documents :
-```/data/types/:id```
+```/data/types/${id}```
 
 Ex :
 ```
@@ -13,7 +13,7 @@ Ex :
 
 #### Par date de fin et de début :
 ```
-/data/types/event?start_at=${parsable_date}&end_at=${parsable_date}
+/data/types/${id}?start_at=${parsable_date}&end_at=${parsable_date}
 ```
 
 - `start_at` et `end_at` doivent être parsables :
@@ -25,16 +25,31 @@ Ex :
 
 #### Par mois/année :
 ```
-/data/types/event/on/${month}/${year}
+/data/types/${id}/on/${month}/${year}
 ```
 - month doit être compris dans ` ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]`
 - year doit être compris entre l'année en cours (2019) et 1990
+
+#### Par mot clés (fulltext) :
+
+```
+/data/types/${id}/search/${keyword}
+```
+
+#### Par tag :
+
+```
+/data/types/${id}/tagged_with/${tag}
+```
 
 #### Pagination :
 
 ```
 /data/types/event?page=${page}&per=${per}
 ```
+
+La pagination peut se cumuler à chaque url précédemment indiquée
+
 
 #### Url d'un item :
 ```/data/items/:id```
