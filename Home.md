@@ -1,0 +1,35 @@
+#### Les url de type de documents :
+```/data/types/:id```
+
+Ex :
+```
+/data/types/event
+/data/types/publication
+/data/types/about
+/data/types/footer
+```
+
+#### Filtrage des url `/data/types/...` :
+
+##### Par date de fin et de début :
+```
+/data/types/event?start_at=${parsable_date}&end_at=${parsable_date}
+```
+
+- start_at et end_at doivent être parsables (`01/12/2018`, `2018-12-01`, etc...)
+- start_at doit être inférieur à end_at
+
+##### Par mois/année :
+```
+/data/types/event/on/${month}/${year}
+```
+- month doit être compris dans ` ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]`
+- year doit être compris entre l'année en cours (2019) et 1990
+ 
+#### Url d'un item :
+```/data/items/:id```
+
+####
+Les objets medias sont branchés sur imgix pour le moment; les urls peuvent être recomposées comme suit :
+
+`https://ccs-assets.imgix.net/${media.key}?w=300&h=300&fit=crop`
