@@ -16,7 +16,7 @@ Ex :
 /data/types/event?start_at=${parsable_date}&end_at=${parsable_date}
 ```
 
-- start_at et end_at doivent être parsables (`01/12/2018`, `2018-12-01`, etc...)
+- start_at et end_at doivent être parsables (`01/12/2018`, `2018-01-12`, `01.12.2018`, `Tue, 01 Jan 2019 15:23:56 UTC +00:00` etc...)
 - start_at doit être inférieur à end_at
 
 #### Par mois/année :
