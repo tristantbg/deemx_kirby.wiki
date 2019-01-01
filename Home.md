@@ -1,4 +1,4 @@
-#### Les url de type de documents :
+### Les url de type de documents :
 ```/data/types/:id```
 
 Ex :
@@ -9,9 +9,9 @@ Ex :
 /data/types/footer
 ```
 
-#### Filtrage des url `/data/types/...` :
+### Filtrage des url `/data/types/...` :
 
-##### Par date de fin et de début :
+#### Par date de fin et de début :
 ```
 /data/types/event?start_at=${parsable_date}&end_at=${parsable_date}
 ```
@@ -19,7 +19,7 @@ Ex :
 - start_at et end_at doivent être parsables (`01/12/2018`, `2018-12-01`, etc...)
 - start_at doit être inférieur à end_at
 
-##### Par mois/année :
+#### Par mois/année :
 ```
 /data/types/event/on/${month}/${year}
 ```
