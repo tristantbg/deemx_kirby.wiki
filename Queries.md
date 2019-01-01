@@ -21,7 +21,9 @@ Ex :
   - `2018-12-01`
   - `01.12.2018`
   - `Tue, 01 Jan 2019 15:23:56 UTC +00:00`
-- start_at doit être inférieur à end_at
+- `start_at` doit être inférieur à `end_at`
+
+Si ces conditions ne sont pas remplies, le serveur retournera uniquement un réponse contenant une clé `error`, précisant l'origine de l'erreur
 
 #### Par mois/année :
 ```
