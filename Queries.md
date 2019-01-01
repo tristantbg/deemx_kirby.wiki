@@ -23,7 +23,7 @@ Ex :
   - `Tue, 01 Jan 2019 15:23:56 UTC +00:00`
 - `start_at` doit être inférieur à `end_at`
 
-Si ces conditions ne sont pas remplies, le serveur retournera uniquement un réponse contenant une clé `error`, précisant l'origine de l'erreur
+Si ces conditions ne sont pas remplies, le serveur retournera uniquement une clé `error`
 
 #### Par mois/année :
 ```
